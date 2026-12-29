@@ -25,7 +25,9 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
 
 ## 2. Circuit Topologies & Summary Table
 
+
 <img width="1217" height="602" alt="image" src="https://github.com/user-attachments/assets/25f67511-c14f-4d86-8a86-beff363f919e" />
+Figure 1: L Network, 2 Element Network
 
 
 | Network | Filter Type | Direction | $R_S$ ($\Omega$) | $R_L$ ($\Omega$) | Series Component | Shunt Component |
@@ -45,11 +47,14 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
   $$L = \frac{Q R_S}{\omega} = \frac{1.7321 \times 50}{6.2832 \times 10^8} \approx 137.8\text{ nH}$$
   $$C = \frac{Q}{\omega R_L} = \frac{1.7321}{6.2832 \times 10^8 \times 200} \approx 13.78\text{ pF}$$
 
-| Schematic | $S_{11}$ & $S_{21}$ Results |
-| :---: | :---: |
+
+
 | <img width="1298" height="480" alt="image" src="https://github.com/user-attachments/assets/619d3f33-24a2-4549-a494-98bfbd46ec99" />
-| <img width="848" height="418" alt="image" src="https://github.com/user-attachments/assets/cba6123e-c7b2-4517-baab-2ab53cba452a" />
- |
+Figure 2: Schematic
+
+ <img width="848" height="418" alt="image" src="https://github.com/user-attachments/assets/cba6123e-c7b2-4517-baab-2ab53cba452a" />
+ $S_{11}$ & $S_{21}$ Results
+
 
 ---
 
@@ -59,9 +64,14 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
   $$C = \frac{1}{\omega Q R_S} = \frac{1}{6.2832 \times 10^8 \times 1.7321 \times 50} \approx 18.38\text{ pF}$$
   $$L = \frac{R_L}{\omega Q} = \frac{200}{6.2832 \times 10^8 \times 1.7321} \approx 183.8\text{ nH}$$
 
-| Schematic | $S_{11}$ & $S_{21}$ Results |
-| :---: | :---: |
-| ![Network b schematic](images/network_b_schematic.png) | ![Network b S-parameters](images/network_b_results.png) |
+
+<img width="994" height="333" alt="image" src="https://github.com/user-attachments/assets/f9b8289e-434c-41b4-b71e-50bf8b531b09" />
+ 
+Figure 4: Schematic
+
+<img width="870" height="496" alt="image" src="https://github.com/user-attachments/assets/66a9df9d-7063-44f4-a3eb-413f86fda34f" />
+
+Figure 5: $S_{11}$ & $S_{21}$ Results
 
 ---
 
@@ -71,10 +81,14 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
   $$C = \frac{Q}{\omega R_S} = \frac{1.7321}{6.2832 \times 10^8 \times 200} \approx 13.78\text{ pF}$$
   $$L = \frac{Q R_L}{\omega} = \frac{1.7321 \times 50}{6.2832 \times 10^8} \approx 137.8\text{ nH}$$
 
-| Schematic | $S_{11}$ & $S_{21}$ Results |
-| :---: | :---: |
-| ![Network c schematic](images/network_c_schematic.png) | ![Network c S-parameters](images/network_c_results.png) |
 
+<img width="1073" height="299" alt="image" src="https://github.com/user-attachments/assets/3b97f882-f4d9-4773-8c83-15f1271461d0" />
+
+Figure 6: Schematic
+
+<img width="813" height="441" alt="image" src="https://github.com/user-attachments/assets/53d572bc-fd90-482e-9921-71a741e98cad" />
+ 
+Figure 7: $S_{11}$ & $S_{21}$ Results
 ---
 
 ### Example 4 — Network (d): High-Pass, Step-Down ($200\ \Omega \to 50\ \Omega$)
@@ -83,10 +97,14 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
   $$L = \frac{R_S}{\omega Q} = \frac{200}{6.2832 \times 10^8 \times 1.7321} \approx 183.8\text{ nH}$$
   $$C = \frac{1}{\omega Q R_L} = \frac{1}{6.2832 \times 10^8 \times 1.7321 \times 50} \approx 18.38\text{ pF}$$
 
-| Schematic | $S_{11}$ & $S_{21}$ Results |
-| :---: | :---: |
-| ![Network d schematic](images/network_d_schematic.png) | ![Network d S-parameters](images/network_d_results.png) |
 
+<img width="1071" height="294" alt="image" src="https://github.com/user-attachments/assets/a3f589e0-8079-467b-ab02-611c24bb700b" />
+
+Figure 8: Schematic
+
+<img width="802" height="519" alt="image" src="https://github.com/user-attachments/assets/159bd0c7-2f65-4c30-a674-5ac1d570b217" />
+
+Figure 9: $S_{11}$ & $S_{21}$ Results
 ---
 
 ## 4. Qucs Studio Simulation Setup
@@ -100,19 +118,3 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
 
 ---
 
-## 5. Folder Structure
-
-```text
-.
-├── README.md
-└── images/
-    ├── topologies.png
-    ├── network_a_schematic.png
-    ├── network_a_results.png
-    ├── network_b_schematic.png
-    ├── network_b_results.png
-    ├── network_c_schematic.png
-    ├── network_c_results.png
-    ├── network_d_schematic.png
-    └── network_d_results.png
-```
