@@ -27,7 +27,10 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
 
 
 <img width="1217" height="602" alt="image" src="https://github.com/user-attachments/assets/25f67511-c14f-4d86-8a86-beff363f919e" />
+
 Figure 1: L Network, 2 Element Network
+
+
 
 
 | Network | Filter Type | Direction | $R_S$ ($\Omega$) | $R_L$ ($\Omega$) | Series Component | Shunt Component |
@@ -89,6 +92,7 @@ Figure 6: Schematic
 <img width="813" height="441" alt="image" src="https://github.com/user-attachments/assets/53d572bc-fd90-482e-9921-71a741e98cad" />
  
 Figure 7: $S_{11}$ & $S_{21}$ Results
+
 ---
 
 ### Example 4 — Network (d): High-Pass, Step-Down ($200\ \Omega \to 50\ \Omega$)
@@ -105,6 +109,7 @@ Figure 8: Schematic
 <img width="802" height="519" alt="image" src="https://github.com/user-attachments/assets/159bd0c7-2f65-4c30-a674-5ac1d570b217" />
 
 Figure 9: $S_{11}$ & $S_{21}$ Results
+
 ---
 
 ## 4. Qucs Studio Simulation Setup
