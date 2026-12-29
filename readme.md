@@ -56,7 +56,7 @@ Figure 1: L Network, 2 Element Network
 Figure 2: Schematic
 
  <img width="848" height="418" alt="image" src="https://github.com/user-attachments/assets/cba6123e-c7b2-4517-baab-2ab53cba452a" />
- $S_{11}$ & $S_{21}$ Results
+Figure 3: $S_{11}$ & $S_{21}$ Results
 
 
 ---
