@@ -25,7 +25,8 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
 
 ## 2. Circuit Topologies & Summary Table
 
-![All four L-section topologies](images/topologies.png)
+<img width="1217" height="602" alt="image" src="https://github.com/user-attachments/assets/25f67511-c14f-4d86-8a86-beff363f919e" />
+
 
 | Network | Filter Type | Direction | $R_S$ ($\Omega$) | $R_L$ ($\Omega$) | Series Component | Shunt Component |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -46,7 +47,9 @@ $$Q = \sqrt{\frac{200}{50} - 1} = \sqrt{3} \approx 1.7321, \qquad \omega = 2\pi(
 
 | Schematic | $S_{11}$ & $S_{21}$ Results |
 | :---: | :---: |
-| ![Network a schematic](images/network_a_schematic.png) | ![Network a S-parameters](images/network_a_results.png) |
+| <img width="1298" height="480" alt="image" src="https://github.com/user-attachments/assets/619d3f33-24a2-4549-a494-98bfbd46ec99" />
+| <img width="848" height="418" alt="image" src="https://github.com/user-attachments/assets/cba6123e-c7b2-4517-baab-2ab53cba452a" />
+ |
 
 ---
 
