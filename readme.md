@@ -52,12 +52,11 @@ Figure 1: L Network, 2 Element Network
 
 
 
-| <img width="1298" height="480" alt="image" src="https://github.com/user-attachments/assets/619d3f33-24a2-4549-a494-98bfbd46ec99" />
+ <img width="1298" height="480" alt="image" src="https://github.com/user-attachments/assets/619d3f33-24a2-4549-a494-98bfbd46ec99" />
 Figure 2: Schematic
 
  <img width="848" height="418" alt="image" src="https://github.com/user-attachments/assets/cba6123e-c7b2-4517-baab-2ab53cba452a" />
 Figure 3: $S_{11}$ & $S_{21}$ Results
-
 
 ---
 
@@ -69,11 +68,9 @@ Figure 3: $S_{11}$ & $S_{21}$ Results
 
 
 <img width="994" height="333" alt="image" src="https://github.com/user-attachments/assets/f9b8289e-434c-41b4-b71e-50bf8b531b09" />
- 
 Figure 4: Schematic
 
 <img width="870" height="496" alt="image" src="https://github.com/user-attachments/assets/66a9df9d-7063-44f4-a3eb-413f86fda34f" />
-
 Figure 5: $S_{11}$ & $S_{21}$ Results
 
 ---
@@ -86,11 +83,9 @@ Figure 5: $S_{11}$ & $S_{21}$ Results
 
 
 <img width="1073" height="299" alt="image" src="https://github.com/user-attachments/assets/3b97f882-f4d9-4773-8c83-15f1271461d0" />
-
 Figure 6: Schematic
 
-<img width="813" height="441" alt="image" src="https://github.com/user-attachments/assets/53d572bc-fd90-482e-9921-71a741e98cad" />
- 
+<img width="813" height="441" alt="image" src="https://github.com/user-attachments/assets/53d572bc-fd90-482e-9921-71a741e98cad" /> 
 Figure 7: $S_{11}$ & $S_{21}$ Results
 
 ---
@@ -103,11 +98,9 @@ Figure 7: $S_{11}$ & $S_{21}$ Results
 
 
 <img width="1071" height="294" alt="image" src="https://github.com/user-attachments/assets/a3f589e0-8079-467b-ab02-611c24bb700b" />
-
 Figure 8: Schematic
 
 <img width="802" height="519" alt="image" src="https://github.com/user-attachments/assets/159bd0c7-2f65-4c30-a674-5ac1d570b217" />
-
 Figure 9: $S_{11}$ & $S_{21}$ Results
 
 ---
